@@ -7,7 +7,7 @@
 - basePower; add baseSteam and/or baseElectric for their equipment. Both expansions require basePower.
 - The relevant external power mod for an optional converter.
 
-Use authorised release files when available. This wiki does not announce a CurseForge upload. Never put a `-deobf`, sources or Javadoc jar into an ordinary modpack.
+Download basePower from its [CurseForge project](https://www.curseforge.com/minecraft/mc-mods/basepower), ID `1780140`, and use matching authorised companion files when available. Never put a `-deobf`, sources or Javadoc jar into an ordinary modpack.
 
 ## Moving An Original Advantage World
 

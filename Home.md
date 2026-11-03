@@ -4,7 +4,7 @@ basePower continues DrCyano's Power Advantage as a Base Metals expansion for Min
 
 <img src="https://raw.githubusercontent.com/wiki/MinecraftModDevelopmentMods/basePower/assets/basepower-logo.png" width="144" align="right" alt="basePower logo, a Base Metals expansion">
 
-**This edition covers Minecraft 1.10.2**, basePower `2.4.4.110021`, baseSteam `2.2.6.110021` and baseElectric `2.2.6.110021`. These are maintained source versions, not an announcement that a download has been published. Do not apply instructions from later Minecraft ports to this edition.
+**This edition covers Minecraft 1.10.2**, basePower `2.4.4.110021`, baseSteam `2.2.6.110021` and baseElectric `2.2.6.110021`. basePower is available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/basepower), project `1780140`. Companion versions refer to maintained source; this is not an announcement of their publication. Do not apply instructions from later Minecraft ports to this edition.
 
 ## Start Here
 
